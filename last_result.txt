@@ -1,0 +1,6 @@
+Voting Result:
+Kabir: 0 votes
+Asad: 1 votes
+Hunain: 0 votes
+
+Winner: Asad
